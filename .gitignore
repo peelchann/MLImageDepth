@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+.Python
+venv/
+env/
+.venv/
+
+# Conda
+.conda/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ml-sharp repo (it's Apple's repo, clone separately)
+ml-sharp/
+
+# Large output files (generated, can be recreated)
+outputs/*.ply
+
+# Input images (personal photos)
+inputs/*.HEIC
+inputs/*.heic
+inputs/*.jpg
+inputs/*.jpeg
+inputs/*.png
+inputs/*.JPG
+inputs/*.JPEG
+inputs/*.PNG
+
+# Model weights cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
